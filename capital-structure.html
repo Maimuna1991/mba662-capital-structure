@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MBA Module Hub — Capital Structure</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="inner">
+    <div class="brand">
+      <div class="title">MBA Module Hub</div>
+      <div class="sub">Generated 2026-01-14 00:02 • GitHub Pages-ready • Add future modules as new tabs</div>
+    </div>
+    <div class="tabs">
+      <a class="tab" href="index.html">Home</a>
+      <a class="tab active" href="capital-structure.html">Capital Structure <span class="small">(Module 1)</span></a>
+      <a class="tab" href="case.html">Case Study <span class="small">(Garmin)</span></a>
+      <a class="tab" href="modules.html">Future Modules</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <div class="h1">Capital Structure (Interactive)</div>
+    <p class="lead">Navigate the slides like a website. Use the quick checks to keep the room engaged. Designed for an MBA first class: intuition → taxes → distress → tradeoff → agency → information.</p>
+    <div class="pills">
+      <div class="pill">✅ 30-slide walkthrough</div>
+      <div class="pill">🧠 Quick checks + reflection</div>
+      <div class="pill">🎓 “CFO lens” prompts</div>
+      <div class="pill">Works on GitHub Pages</div>
+    </div>
+    <div class="btnrow" style="margin-top:12px">
+      <a class="btn" href="#s1">▶ Start</a>
+      <a class="btn secondary" href="case.html">Go to Case Study →</a>
+      <button class="btn good" type="button" onclick="toggleBoardroom()">🖥️ Boardroom mode</button>
+    </div>
+    <div class="progwrap">
+      <div class="progress" aria-label="module progress"><div id="progbar"></div></div>
+      <div class="proglabel" id="progtxt">Progress: 0%</div>
+      <div class="pill">Tip: use ←/→ keys to move slides</div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <input class="search" id="search" type="search" placeholder="Search slide titles…" oninput="filterTOC()"/>
+      <div class="toc" id="toc"><a href="#s1"><span class="n">1</span><span class="t">Capital Structure: MBA Overview</span></a>
+<a href="#s2"><span class="n">2</span><span class="t">What Is Capital Structure?</span></a>
+<a href="#s3"><span class="n">3</span><span class="t">MM Proposition I (No Taxes)</span></a>
+<a href="#s4"><span class="n">4</span><span class="t">Why Debt Exists: Taxes</span></a>
+<a href="#s5"><span class="n">5</span><span class="t">Interest Tax Shield</span></a>
+<a href="#s6"><span class="n">6</span><span class="t">Valuing the Tax Shield</span></a>
+<a href="#s7"><span class="n">7</span><span class="t">WACC with Corporate Taxes</span></a>
+<a href="#s8"><span class="n">8</span><span class="t">Limits of Tax Benefits</span></a>
+<a href="#s9"><span class="n">9</span><span class="t">Recap Intuition</span></a>
+<a href="#s10"><span class="n">10</span><span class="t">MM Proposition with Taxes</span></a>
+<a href="#s11"><span class="n">11</span><span class="t">Default and Bankruptcy</span></a>
+<a href="#s12"><span class="n">12</span><span class="t">Bankruptcy in Perfect Markets</span></a>
+<a href="#s13"><span class="n">13</span><span class="t">Direct Bankruptcy Costs</span></a>
+<a href="#s14"><span class="n">14</span><span class="t">Indirect Distress Costs</span></a>
+<a href="#s15"><span class="n">15</span><span class="t">Who Pays Distress Costs?</span></a>
+<a href="#s16"><span class="n">16</span><span class="t">Tradeoff Theory</span></a>
+<a href="#s17"><span class="n">17</span><span class="t">Optimal Leverage</span></a>
+<a href="#s18"><span class="n">18</span><span class="t">Industry Differences</span></a>
+<a href="#s19"><span class="n">19</span><span class="t">Agency Costs of Debt</span></a>
+<a href="#s20"><span class="n">20</span><span class="t">Asset Substitution</span></a>
+<a href="#s21"><span class="n">21</span><span class="t">Debt Overhang</span></a>
+<a href="#s22"><span class="n">22</span><span class="t">Agency Benefits of Debt</span></a>
+<a href="#s23"><span class="n">23</span><span class="t">Free Cash Flow Hypothesis</span></a>
+<a href="#s24"><span class="n">24</span><span class="t">Leverage and Control</span></a>
+<a href="#s25"><span class="n">25</span><span class="t">Asymmetric Information</span></a>
+<a href="#s26"><span class="n">26</span><span class="t">Debt as a Signal</span></a>
+<a href="#s27"><span class="n">27</span><span class="t">Equity Issuance &amp; Lemons</span></a>
+<a href="#s28"><span class="n">28</span><span class="t">Capital Structure in Practice</span></a>
+<a href="#s29"><span class="n">29</span><span class="t">Putting It All Together</span></a>
+<a href="#s30"><span class="n">30</span><span class="t">Key Takeaways</span></a></div>
+      <hr class="sep"/>
+      <div class="callout">
+        <b>In-class play mode</b><br/>
+        1) Run one quick check every ~10 minutes.<br/>
+        2) Ask students to defend answers in 1 sentence.<br/>
+        3) Transition to Garmin case after slide 30.
+      </div>
+    </aside>
+    <main>
+      
+    <section class="slide" id="s1">
+      <div class="kicker">Slide 1 of 30</div>
+      <h2>Capital Structure: MBA Overview</h2>
+      <ul><li>Why capital structure matters</li><li>Debt vs equity intuition</li><li>What this session covers</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s2">
+      <div class="kicker">Slide 2 of 30</div>
+      <h2>What Is Capital Structure?</h2>
+      <ul><li>Mix of debt and equity</li><li>Balance sheet perspective</li><li>Market vs book values</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s3">
+      <div class="kicker">Slide 3 of 30</div>
+      <h2>MM Proposition I (No Taxes)</h2>
+      <ul><li>Firm value independent of capital structure</li><li>Key assumptions</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">In the Modigliani–Miller world (no taxes, perfect markets), changing debt vs equity primarily…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz3" value="0"> Changes the total value of the firm</label><label class="choice"><input type="radio" name="quiz3" value="1"> Changes how cash flows are divided, not the total value</label><label class="choice"><input type="radio" name="quiz3" value="2"> Eliminates business risk</label><label class="choice"><input type="radio" name="quiz3" value="3"> Guarantees lower WACC</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz3', 1, 'MM Proposition I: in a perfect market without taxes, capital structure does not change total firm value.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz3')">Reset</button>
+          </div>
+          <div id="quiz3_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s4">
+      <div class="kicker">Slide 4 of 30</div>
+      <h2>Why Debt Exists: Taxes</h2>
+      <ul><li>Interest is tax-deductible</li><li>Creates tax shield</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s5">
+      <div class="kicker">Slide 5 of 30</div>
+      <h2>Interest Tax Shield</h2>
+      <ul><li>Tax shield = Tc × Interest</li><li>Increases total firm value</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">The interest tax shield increases value because interest…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz5" value="0"> Raises EBIT</label><label class="choice"><input type="radio" name="quiz5" value="1"> Is tax-deductible at the corporate level</label><label class="choice"><input type="radio" name="quiz5" value="2"> Reduces operating risk</label><label class="choice"><input type="radio" name="quiz5" value="3"> Eliminates agency conflicts</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz5', 1, 'Corporate taxes are paid after interest is deducted, so interest reduces taxable income.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz5')">Reset</button>
+          </div>
+          <div id="quiz5_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s6">
+      <div class="kicker">Slide 6 of 30</div>
+      <h2>Valuing the Tax Shield</h2>
+      <ul><li>PV of tax shield</li><li>Permanent vs temporary debt</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s7">
+      <div class="kicker">Slide 7 of 30</div>
+      <h2>WACC with Corporate Taxes</h2>
+      <ul><li>After-tax cost of debt</li><li>Lower WACC with leverage</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s8">
+      <div class="kicker">Slide 8 of 30</div>
+      <h2>Limits of Tax Benefits</h2>
+      <ul><li>Need taxable income</li><li>Interest caps and uncertainty</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s9">
+      <div class="kicker">Slide 9 of 30</div>
+      <h2>Recap Intuition</h2>
+      <ul><li>Debt-financed payout</li><li>Who benefits and why</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s10">
+      <div class="kicker">Slide 10 of 30</div>
+      <h2>MM Proposition with Taxes</h2>
+      <ul><li>VL = VU + PV(Tax Shield)</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s11">
+      <div class="kicker">Slide 11 of 30</div>
+      <h2>Default and Bankruptcy</h2>
+      <ul><li>Default vs financial distress</li><li>Legal vs economic distress</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s12">
+      <div class="kicker">Slide 12 of 30</div>
+      <h2>Bankruptcy in Perfect Markets</h2>
+      <ul><li>No value loss</li><li>Ownership transfer</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">The most important idea about bankruptcy costs is that they…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz12" value="0"> Are mainly transfers between debt and equity</label><label class="choice"><input type="radio" name="quiz12" value="1"> Can destroy total value (direct + indirect costs)</label><label class="choice"><input type="radio" name="quiz12" value="2"> Only matter after liquidation</label><label class="choice"><input type="radio" name="quiz12" value="3"> Are always small (≈1%)</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz12', 1, 'Direct and indirect distress costs can reduce the total pie available to investors.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz12')">Reset</button>
+          </div>
+          <div id="quiz12_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s13">
+      <div class="kicker">Slide 13 of 30</div>
+      <h2>Direct Bankruptcy Costs</h2>
+      <ul><li>Legal and advisory costs</li><li>Typically 3–4%</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s14">
+      <div class="kicker">Slide 14 of 30</div>
+      <h2>Indirect Distress Costs</h2>
+      <ul><li>Customers, suppliers, employees</li><li>Often larger than direct</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s15">
+      <div class="kicker">Slide 15 of 30</div>
+      <h2>Who Pays Distress Costs?</h2>
+      <ul><li>Anticipated by investors</li><li>Borne by shareholders</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s16">
+      <div class="kicker">Slide 16 of 30</div>
+      <h2>Tradeoff Theory</h2>
+      <ul><li>Tax benefits vs distress costs</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">Tradeoff theory says firms choose leverage by balancing…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz16" value="0"> Dividends vs repurchases</label><label class="choice"><input type="radio" name="quiz16" value="1"> Tax benefits of debt vs costs of financial distress/agency</label><label class="choice"><input type="radio" name="quiz16" value="2"> Growth vs maturity</label><label class="choice"><input type="radio" name="quiz16" value="3"> Beta vs alpha</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz16', 1, 'Value rises with tax shields but falls with expected distress/agency costs at higher leverage.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz16')">Reset</button>
+          </div>
+          <div id="quiz16_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s17">
+      <div class="kicker">Slide 17 of 30</div>
+      <h2>Optimal Leverage</h2>
+      <ul><li>Value-maximizing debt level</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s18">
+      <div class="kicker">Slide 18 of 30</div>
+      <h2>Industry Differences</h2>
+      <ul><li>Stable firms: more debt</li><li>Growth firms: less debt</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s19">
+      <div class="kicker">Slide 19 of 30</div>
+      <h2>Agency Costs of Debt</h2>
+      <ul><li>Risk shifting</li><li>Debt overhang</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s20">
+      <div class="kicker">Slide 20 of 30</div>
+      <h2>Asset Substitution</h2>
+      <ul><li>Shareholders take excessive risk</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">Asset substitution is when shareholders prefer…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz20" value="0"> Safer projects to protect debtholders</label><label class="choice"><input type="radio" name="quiz20" value="1"> Riskier projects that can shift downside to debtholders</label><label class="choice"><input type="radio" name="quiz20" value="2"> Lower leverage to maximize tax shields</label><label class="choice"><input type="radio" name="quiz20" value="3"> Repurchases instead of dividends</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz20', 1, 'When distressed, equity can gain from increasing risk even if it lowers total firm value.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz20')">Reset</button>
+          </div>
+          <div id="quiz20_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s21">
+      <div class="kicker">Slide 21 of 30</div>
+      <h2>Debt Overhang</h2>
+      <ul><li>Underinvestment in positive NPV projects</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s22">
+      <div class="kicker">Slide 22 of 30</div>
+      <h2>Agency Benefits of Debt</h2>
+      <ul><li>Discipline managers</li><li>Reduce free cash flow waste</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s23">
+      <div class="kicker">Slide 23 of 30</div>
+      <h2>Free Cash Flow Hypothesis</h2>
+      <ul><li>Debt commits cash flows</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s24">
+      <div class="kicker">Slide 24 of 30</div>
+      <h2>Leverage and Control</h2>
+      <ul><li>Ownership concentration</li><li>Managerial incentives</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s25">
+      <div class="kicker">Slide 25 of 30</div>
+      <h2>Asymmetric Information</h2>
+      <ul><li>Managers know more than investors</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s26">
+      <div class="kicker">Slide 26 of 30</div>
+      <h2>Debt as a Signal</h2>
+      <ul><li>Credible commitment</li><li>Signals confidence</li></ul>
+      
+        <div class="quiz">
+          <div class="q">Quick check</div>
+          <div class="muted">Under asymmetric information, issuing equity can be interpreted as…</div>
+          <div style="display:grid;gap:8px;margin-top:10px"><label class="choice"><input type="radio" name="quiz26" value="0"> A neutral financing choice</label><label class="choice"><input type="radio" name="quiz26" value="1"> Potentially bad news (adverse selection/lemons)</label><label class="choice"><input type="radio" name="quiz26" value="2"> A guaranteed value increase</label><label class="choice"><input type="radio" name="quiz26" value="3"> A sign of lower business risk</label></div>
+          <div class="btnrow" style="margin-top:10px">
+            <button class="btn good" type="button" onclick="grade('quiz26', 1, 'If managers issue equity when they think the stock is overvalued, markets may discount the price.')">Check</button>
+            <button class="btn secondary" type="button" onclick="resetQuiz('quiz26')">Reset</button>
+          </div>
+          <div id="quiz26_fb" class="feedback"></div>
+        </div>
+        
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s27">
+      <div class="kicker">Slide 27 of 30</div>
+      <h2>Equity Issuance &amp; Lemons</h2>
+      <ul><li>Adverse selection</li><li>Equity undervaluation</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s28">
+      <div class="kicker">Slide 28 of 30</div>
+      <h2>Capital Structure in Practice</h2>
+      <ul><li>Why firms under-lever</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s29">
+      <div class="kicker">Slide 29 of 30</div>
+      <h2>Putting It All Together</h2>
+      <ul><li>Taxes, distress, agency, information</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+    <section class="slide" id="s30">
+      <div class="kicker">Slide 30 of 30</div>
+      <h2>Key Takeaways</h2>
+      <ul><li>No single optimal ratio</li><li>Context matters</li></ul>
+      
+      <div class="badge">Teach tip: ask “So what?” → cash flows, risk, valuation, decision.</div>
+    </section>
+    
+
+      <div class="card">
+        <h2>1-minute exit ticket (copy/paste)</h2>
+        <p class="muted">Have students submit this in Canvas or as a quick chat response.</p>
+        <textarea class="input" id="exit_ticket" rows="5">In one sentence: What is the best single reason to use debt? 
+In one sentence: What is the best single reason to avoid too much debt?
+What would you monitor as CFO after a leverage change?</textarea>
+        <div class="btnrow">
+          <button class="btn" type="button" onclick="copyTextFrom('exit_ticket')">Copy</button>
+        </div>
+      </div>
+
+      <div class="footer">Tip: To add your next module, duplicate capital-structure.html and change the tab label in the nav.</div>
+    </main>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MBA Module Hub — Case Study</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="inner">
+    <div class="brand">
+      <div class="title">MBA Module Hub</div>
+      <div class="sub">Generated 2026-01-14 00:02 • GitHub Pages-ready • Add future modules as new tabs</div>
+    </div>
+    <div class="tabs">
+      <a class="tab" href="index.html">Home</a>
+      <a class="tab" href="capital-structure.html">Capital Structure <span class="small">(Module 1)</span></a>
+      <a class="tab active" href="case.html">Case Study <span class="small">(Garmin)</span></a>
+      <a class="tab" href="modules.html">Future Modules</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <div class="h1">Case Study: Garmin & the Capital Structure Decision</div>
+    <p class="lead">Students act as advisors to the CFO. The goal is judgment: value creation logic, risk, flexibility, and scenario sensitivity — not mechanical computation.</p>
+    <div class="pills">
+      <div class="pill">CFO-style reasoning</div>
+      <div class="pill">Scenario thinking</div>
+      <div class="pill">Decision + what to monitor</div>
+    </div>
+    <div class="btnrow" style="margin-top:12px">
+      <a class="btn" href="#case">Read the case</a>
+      <a class="btn secondary" href="#deliverable">Student deliverable</a>
+      <a class="btn warn" href="#policy">AI policy</a>
+    </div>
+  </div>
+
+  <div class="grid2" id="deliverable">
+    <div class="card">
+      <h2>Student deliverable (no calculations needed)</h2>
+      <p class="muted"><b>One-slide board update</b> + <b>90-second verbal brief</b>:</p>
+      <ul>
+        <li>Recommendation: no/low/moderate/high leverage</li>
+        <li>Value logic: where does value come from? where can it be destroyed?</li>
+        <li>Risk & flexibility: what worsens with leverage?</li>
+        <li>Scenario sensitivity: rates up / competition up / cash flow volatility up</li>
+        <li>One key metric to monitor after the decision</li>
+      </ul>
+      <div class="badge">Teach tip: after each group, ask one follow-up: “What would change your mind?”</div>
+    </div>
+
+    <div class="card">
+      <h2>Interactive prompts (use live)</h2>
+      <p class="muted">Pick one and let groups debate for 2 minutes.</p>
+      <div class="accordion">
+        <details open>
+          <summary>Prompt A: The “too conservative” question</summary>
+          <p class="muted">If Garmin is debt-free, what opportunity cost might it be paying (WACC, discipline, signaling)?</p>
+        </details>
+        <details>
+          <summary>Prompt B: Flexibility vs value</summary>
+          <p class="muted">If leverage increases value today, why might the CFO still avoid it?</p>
+        </details>
+        <details>
+          <summary>Prompt C: Scenario selection</summary>
+          <p class="muted">Which scenario (stable, gradual, sharp borrowing costs) feels most realistic and why?</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+
+    <div class="card" style="margin-top:14px">
+      <h2>Scenario slider (discussion mode)</h2>
+      <p class="muted">Move the slider to shift the CFO recommendation posture. Use this to make groups defend tradeoffs.</p>
+      <label class="small">Recommendation posture: <b id="sc_name"></b></label>
+      <input class="input" id="scenario" type="range" min="1" max="3" step="1" value="2" />
+      <div class="badge" id="sc_text" style="margin-top:10px"></div>
+      <div class="small">Ask: “What would need to be true for this posture to be appropriate?”</div>
+    </div>
+    
+  <div class="card" id="case" style="margin-top:14px">
+    <p class='muted'>Case 1: Capital Structure</p>
+<h2>Case Summary: Garmin and the Capital Structure Decision</h2>
+<h2>Company and Context</h2>
+<p class='muted'>Garmin Ltd. is a publicly traded technology company best known for GPS-enabled products across several segments, including automotive, aviation, fitness, marine, and outdoor devices. Founded in 1989, Garmin is a mature, profitable firm with a global presence and a reputation for conservative financial management.</p>
+<p class='muted'>By 2019, Garmin had grown into a multi-billion-dollar company with:</p>
+<p class='muted'>Annual revenue of roughly $3.3 billion</p>
+<p class='muted'>Operating income close to $780 million</p>
+<p class='muted'>Net income of approximately $700 million</p>
+<p class='muted'>Significant cash and marketable securities on its balance sheet</p>
+<p class='muted'>No long-term debt outstanding</p>
+<h2>The Decision Maker</h2>
+<p class='muted'>The case centers on Douglas Boessen, Garmin’s Chief Financial Officer. As he prepares for the summer of 2019, Boessen decides it is time to formally review the company’s capital structure—something that has been postponed for years.</p>
+<p class='muted'>His concern is not financial distress, but the opposite:
+Garmin may be too conservative.</p>
+<h2>Why the Question Arises</h2>
+<p class='muted'>The broader market environment is characterized by:</p>
+<p class='muted'>Historically low interest rates</p>
+<p class='muted'>Many large corporations issuing debt at attractive costs</p>
+<p class='muted'>Widespread use of leverage to reduce the cost of capital</p>
+<p class='muted'>Boessen begins to question whether Garmin’s all-equity structure is still optimal or whether introducing debt could increase firm value by lowering the company’s weighted average cost of capital (WACC).</p>
+<h2>Capital Structure Alternatives Considered</h2>
+<p class='muted'>Rather than focusing on a single leverage level, the CFO evaluates a range of debt ratios, from very low leverage to aggressive use of debt. Importantly, he recognizes that borrowing costs may not stay constant as leverage increases.</p>
+<p class='muted'>To reflect this uncertainty, three broad scenarios are considered:</p>
+<p class='muted'>Scenario 1: Stable Borrowing Costs</p>
+<p class='muted'>The cost of debt remains low and constant, even as leverage increases.</p>
+<p class='muted'>This scenario emphasizes the tax benefits of debt with minimal perceived risk.</p>
+<p class='muted'>Scenario 2: Moderately Rising Borrowing Costs</p>
+<p class='muted'>The cost of debt increases gradually as leverage rises.</p>
+<p class='muted'>This reflects growing credit risk and introduces a clear tradeoff between tax shields and financial risk.</p>
+<p class='muted'>Scenario 3: Sharply Rising Borrowing Costs</p>
+<p class='muted'>The cost of debt increases significantly at higher leverage levels.</p>
+<p class='muted'>This scenario highlights concerns about financial flexibility, risk of distress, and market perception, particularly for a technology-oriented firm.</p>
+<p class='muted'>Across all scenarios, higher leverage also implies higher risk for equity holders and a higher required return on equity.</p>
+<h2>The Core Issue</h2>
+<p class='muted'>The fundamental question facing the CFO is:</p>
+<p class='muted'>Should Garmin remain an all-equity firm, or should it introduce debt—and if so, how much?</p>
+<p class='muted'>There is no mechanical or purely numerical answer. The decision requires judgment, balancing:</p>
+<p class='muted'>Tax advantages of debt</p>
+<p class='muted'>Increased financial risk</p>
+<p class='muted'>Strategic flexibility</p>
+<p class='muted'>Long-term uncertainty in a competitive technology industry</p>
+<p class='muted'>Please follow the exhibits to answer your questions.</p>
+<h2>Student Assignment: CFO-Style Judgment Exercise</h2>
+<p class='muted'>Students act as advisors to CFO Douglas Boessen and prepare a short CFO-memo-style presentation.
+They are not asked to compute WACC or betas, but they must use the real financial context to justify their reasoning.</p>
+<h2>Guiding Questions for Student Presentations</h2>
+<p class='muted'>Each group should address:</p>
+<p class='muted'>Recommendation</p>
+<p class='muted'>Should Garmin introduce debt?</p>
+<p class='muted'>If yes, should it be low, moderate, or high leverage?</p>
+<p class='muted'>Which scenario best reflects reality, and why?</p>
+<p class='muted'>Value Creation Logic</p>
+<p class='muted'>How does debt potentially create value for Garmin?</p>
+<p class='muted'>At what point could additional debt begin to destroy value?</p>
+<p class='muted'>Risk and Flexibility</p>
+<p class='muted'>What risks increase as leverage rises?</p>
+<p class='muted'>How important is financial flexibility for a firm like Garmin?</p>
+<p class='muted'>Scenario Sensitivity</p>
+<p class='muted'>How would your recommendation change if interest rates rise?</p>
+<p class='muted'>What if Garmin faces greater competition or more volatile cash flows?</p>
+<h2>Bottom-Line CFO Judgment</h2>
+<p class='muted'>In one or two sentences, what would you advise Douglas Boessen to do now?</p>
+<p class='muted'>What key indicator would you monitor after the decision?</p>
+  </div>
+
+  <div class="card" id="policy" style="margin-top:14px">
+    <h2>AI Use Policy (for case study assignments)</h2>
+    <p class="muted">Limited and responsible AI use is permitted. Students remain fully accountable for what they submit and must be able to defend their reasoning.</p>
+    <div class="accordion">
+      
+        <details open>
+          <summary>AI Use Policy</summary>
+          <ul><li>AI Use Policy for Case Study Assignments (MBA Course)</li>
+<li>This course recognizes that AI tools are increasingly used in professional finance settings. Accordingly, limited and responsible use of AI is permitted for case study assignments, subject to the guidelines below.</li></ul>
+        </details>
+        
+
+        <details open>
+          <summary>Permitted Uses (Allowed)</summary>
+          <ul><li>Students may use AI tools as a support resource, including for:</li>
+<li>Clarifying case facts or unfamiliar terminology</li>
+<li>Brainstorming possible approaches or alternative perspectives</li>
+<li>Exploring relevant industry context or background information</li>
+<li>Checking logic, assumptions, or coherence of arguments</li>
+<li>Improving clarity or organization of slides after the analysis is complete</li></ul>
+        </details>
+        
+
+        <details open>
+          <summary>Restricted Uses (Not Allowed)</summary>
+          <ul><li>The following uses are not permitted:</li>
+<li>Generating full case solutions, analyses, or recommendations</li>
+<li>Creating PowerPoint slides or written content that is submitted verbatim</li>
+<li>Answering case questions on behalf of the group</li>
+<li>Replacing group discussion, judgment, or decision-making</li>
+<li>Submitting AI-generated content without review, modification, and understanding</li></ul>
+        </details>
+        
+
+        <details open>
+          <summary>Accountability &amp; Academic Integrity</summary>
+          <ul><li>Students are fully accountable for all work submitted under their names. This means:</li>
+<li>You must be able to clearly explain and defend your analysis, assumptions, and recommendations during discussion or questioning.</li></ul>
+        </details>
+        
+    </div>
+
+    <hr class="sep"/>
+    <h2>Student acknowledgement (optional)</h2>
+    <p class="muted">If you want, ask students to check this box before starting their work (not collected).</p>
+    <label class="choice" style="cursor:default">
+      <input type="checkbox" id="ack"/>
+      I understand the AI policy and will only use AI as allowed. My group will be able to explain and defend our work.
+    </label>
+    <div id="ack_out" class="feedback" style="margin-top:10px"></div>
+    <div class="btnrow" style="margin-top:10px">
+      <button class="btn" type="button" onclick="(function(){const a=document.getElementById('ack');const o=document.getElementById('ack_out'); if(a.checked){o.className='feedback good';o.textContent='✅ Acknowledged.';} else {o.className='feedback bad';o.textContent='Please check the box to acknowledge.';}})()">Confirm</button>
+    </div>
+  </div>
+
+  <div class="footer">Case + policy content sourced from your uploaded documents. Update text directly in case.html if needed.</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

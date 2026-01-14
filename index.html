@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>MBA Module Hub — Home</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="inner">
+    <div class="brand">
+      <div class="title">MBA Module Hub</div>
+      <div class="sub">Generated 2026-01-14 00:02 • GitHub Pages-ready • Add future modules as new tabs</div>
+    </div>
+    <div class="tabs">
+      <a class="tab active" href="index.html">Home</a>
+      <a class="tab" href="capital-structure.html">Capital Structure <span class="small">(Module 1)</span></a>
+      <a class="tab" href="case.html">Case Study <span class="small">(Garmin)</span></a>
+      <a class="tab" href="modules.html">Future Modules</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="hero">
+    <div class="h1">MBA Finance Modules (Interactive Hub)</div>
+    <p class="lead">A modern, student-friendly course site built for GitHub Pages. Each module lives in a tab with interactive slides, quick checks, and applied exercises.</p>
+    <div class="pills">
+      <div class="pill">Innovative</div>
+      <div class="pill">Mobile-friendly</div>
+      <div class="pill">No logins (besides Canvas)</div>
+      <div class="pill">Easy to update weekly</div>
+    </div>
+    <div class="btnrow" style="margin-top:12px">
+      <a class="btn" href="capital-structure.html">▶ Open Module 1: Capital Structure</a>
+      <a class="btn secondary" href="case.html">Open Case Study (Garmin)</a>
+      <button class="btn good" type="button" onclick="toggleBoardroom()">🖥️ Boardroom mode</button>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>How to use in class (simple)</h2>
+      <p class="muted">1) Start in Capital Structure tab.<br/>2) Run 4–6 quick checks (auto feedback).<br/>3) Switch to Case Study tab for the CFO-style discussion.<br/>4) Students follow the AI policy while preparing slides/memos.</p>
+      <div class="btnrow">
+        <a class="btn" href="capital-structure.html#s16">Jump to Tradeoff Theory</a>
+        <a class="btn" href="case.html#policy">Jump to AI Policy</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Warm-up poll (in-class)</h2>
+      <p class="muted"><b>Should Garmin introduce debt?</b> Use this as a quick opener. (Local tally only — for real votes use Mentimeter/Canvas.)</p>
+      <div class="btnrow">
+        <button class="btn good" type="button" onclick="vote('yes')">Yes</button>
+        <button class="btn bad" type="button" onclick="vote('no')">No</button>
+        <button class="btn warn" type="button" onclick="vote('unsure')">Unsure</button>
+        <button class="btn secondary" type="button" onclick="resetPoll()">Reset</button>
+      </div>
+      <div id="poll_out" class="badge" style="margin-top:10px"></div>
+      <div class="small">Tip: re-run the poll after the Tradeoff Theory slide and again after the Agency Costs slide.</div>
+    </div>
+  </div>
+
+  <div class="footer">Generated 2026-01-14 00:02. Edit the HTML files directly on GitHub → Commit → refresh site.</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
